@@ -75,3 +75,19 @@ Description: Stash 3rd party components to make more space for them!
 Author: CoolStar <coolstarorganization@gmail.com>
 Name: Stashing for iOS 9.2 - 9.3.5
 
+Package: tvrshk.tiktokios9
+Version: 0.0.2
+Architecture: iphoneos-arm
+Maintainer: tvrshk
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/tvrshk.tiktokios9_0.0.2_iphoneos-arm.deb
+Size: 20378
+MD5sum: 8936879ec30b8e6cab27adbca3624a50
+SHA1: 5d49a162809b3e3849203802385740a675e4bb76
+SHA256: a9d4313624dd59d7dc00f143bf85d6c9dd7a73ce42f25e4b74140a0f1235a232
+Section: Tweaks
+Description: Фикс TikTok на iOS 9
+Author: tvrshk
+Name: TikTokiOS9
+
